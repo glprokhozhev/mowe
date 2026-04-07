@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Вес монет</string>
+    <string name="b_bksp">ОЧИСТИТЬ</string>
+    <string name="b_eq">=</string>
+    <string name="b_AC">УДАЛИТЬ</string>
+    <string name="b_plus">+</string>
+    <string name="b_minus">-</string>
+    <string name="b_X">10 р</string>
+    <string name="b_V">5 р</string>
+    <string name="b_II">2 р</string>
+    <string name="b_I">1 р</string>
+    <string name="toast_cleared">Очищено</string>
+</resources>

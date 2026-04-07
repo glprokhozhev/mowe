@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.constraint.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".MainActivity">
+
+    <TextView
+            android:text=""
+            android:layout_width="wrap_content"
+            android:layout_weight="0.8"
+            android:layout_height="0dp"
+            android:id="@+id/t_action"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" app:autoSizeTextType="none"
+            app:fontFamily="serif-monospace" app:layout_constraintBottom_toTopOf="@+id/tableLayout2"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintHorizontal_bias="1.0" android:layout_marginRight="16dp"
+            android:layout_marginEnd="16dp" android:layout_marginLeft="16dp" android:layout_marginStart="16dp"/>
+    <TextView
+            android:text="0"
+            android:layout_width="0dp"
+            android:layout_weight="0.8"
+            android:layout_height="wrap_content"
+            android:id="@+id/t_result"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" app:textAllCaps="false"
+            app:autoSizeTextType="uniform" app:fontFamily="monospace"
+            app:layout_constraintBottom_toTopOf="@+id/t_add"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintHorizontal_bias="1.0" android:layout_marginRight="16dp"
+            android:layout_marginEnd="16dp" android:layout_marginLeft="16dp" android:layout_marginStart="16dp"
+    />
+    <TextView
+            android:text="0"
+            android:layout_width="wrap_content"
+            android:layout_weight="0.8"
+            android:layout_height="0dp"
+            android:id="@+id/t_add"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" app:autoSizeTextType="none"
+            app:fontFamily="monospace" app:layout_constraintBottom_toTopOf="@+id/tableLayout2"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintHorizontal_bias="0.0" android:layout_marginRight="16dp"
+            android:layout_marginEnd="16dp" android:layout_marginLeft="16dp" android:layout_marginStart="16dp"
+            android:layout_marginBottom="8dp"/>
+    <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_weight="0.2"
+            app:layout_constraintBottom_toBottomOf="parent" android:id="@+id/tableLayout2">
+
+        <TableRow
+                android:layout_width="match_parent"
+                android:layout_weight="0.1"
+                android:layout_height="match_parent">
+        </TableRow>
+        <TableRow android:layout_width="match_parent" android:layout_weight="0.1" android:layout_height="match_parent">
+
+            <Button
+                    android:text="@string/b_X"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_X"
+                    style="@style/Widget.AppCompat.Button"/>
+            <Button
+                    android:text="@string/b_V"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_V"
+                    style="@style/Widget.AppCompat.Button"/>
+            <Button
+                    android:text="@string/b_II"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_II"
+                    style="@style/Widget.AppCompat.Button"/>
+            <Button
+                    android:text="@string/b_I"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_I"
+                    style="@style/Widget.AppCompat.Button"/>
+        </TableRow>
+        <TableRow android:layout_width="match_parent" android:layout_weight="0.1" android:layout_height="match_parent">
+            <Button
+                    android:text="7"
+                    android:layout_width="wrap_content"
+                    android:layout_weight="0.2"
+                    android:layout_height="match_parent" android:id="@+id/b_7"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="8"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_8"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="9"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_9"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <ImageButton
+                    android:text="@string/b_bksp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_weight="0.2"
+                    app:srcCompat="?attr/actionModeCloseDrawable"
+                    android:id="@+id/b_bksp"
+                    style="@style/Widget.AppCompat.Button"/>
+        </TableRow>
+        <TableRow android:layout_width="match_parent" android:layout_weight="0.1" android:layout_height="match_parent">
+            <Button
+                    android:text="4"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_4"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="5"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_5"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="6"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_6"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="@string/b_minus"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_minus"
+                    style="@style/Widget.AppCompat.Button"/>
+        </TableRow>
+        <TableRow android:layout_width="match_parent" android:layout_weight="0.1" android:layout_height="match_parent">
+            <Button
+                    android:text="1"
+                    android:layout_width="wrap_content"
+                    android:layout_weight="0.2"
+                    android:layout_height="match_parent" android:id="@+id/b_1"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="2"
+                    android:layout_width="wrap_content"
+                    android:layout_weight="0.2"
+                    android:layout_height="match_parent" android:id="@+id/b_2"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="3"
+                    android:layout_width="wrap_content"
+                    android:layout_weight="0.2"
+                    android:layout_height="match_parent" android:id="@+id/b_3"
+
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="@string/b_plus"
+                    android:layout_weight="0.2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_plus"
+                    style="@style/Widget.AppCompat.Button"/>
+        </TableRow>
+        <TableRow
+                android:layout_width="match_parent"
+                android:layout_weight="0.1"
+                android:layout_height="match_parent">
+            <Button
+                    android:text="0"
+                    android:layout_weight="1.6"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_0"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="00"
+                    android:layout_weight="0.1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_00"
+                    style="@style/Widget.AppCompat.Button.Borderless"/>
+            <Button
+                    android:text="@string/b_eq"
+                    android:layout_weight="0.1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent" android:id="@+id/b_eq"
+                    style="@style/Widget.AppCompat.Button.Colored"/>
+        </TableRow>
+    </TableLayout>
+    <ImageButton
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_weight="0.2"
+            app:srcCompat="@drawable/ic_baseline_delete_forever_24"
+            android:id="@+id/b_AC"
+            style="@style/Widget.AppCompat.Button"
+            app:layout_constraintBottom_toTopOf="@+id/tableLayout2" app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginRight="16dp" android:layout_marginEnd="16dp" android:layout_marginBottom="8dp"/>
+
+</android.support.constraint.ConstraintLayout>
